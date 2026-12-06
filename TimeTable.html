@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html Lang="en">
+    <head>
+        <title>Time Table</title>
+        <style>
+            table{
+                width:100%;
+                border-collapse:collapse;
+            }
+            th,td{
+                border:6px lightgrey;
+                padding:8px;
+                text-align:center;
+            }
+            thead th{
+                background:black;
+                color:white;
+            }
+            tfoot td{
+                background:black;
+                color:white;
+                text-align:left;
+            }
+            .row1{
+                background:lightpink;
+            }
+            .row2{
+                background:lightblue;
+            }
+            .elective{
+                background:yellow;
+            }
+            .c1{
+                background:pink;
+            }
+            .c2{
+                background:blue;
+            }
+            .lab{
+                background:grey;
+            }
+        </style>
+    </head>
+    <body>
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2"> Day </th>
+                    <th colspan="2">8:30-10:30</th>
+                    <th>10:30-11:30</th>
+                    <th>11:30-12:30</th>
+                    <th colspan="2">13:30-15:30</th>
+                </tr>
+                <tr>
+                <th>Slot A</th>
+                <th>Slot B</th>
+                <th>Slot C</th>
+                <th>Slot D</th>
+                <th colspan="2">Afternoon Lab</th> 
+                </tr>
+            </thead>
+    <tr class="row-a">
+        <td>Mon</td>
+        <td class="c1">Math</td>
+        <td class="c2">Physics</td>
+        <td>Web</td>
+        <td>Break</td>
+        <td class="lab" colspan="2">programming Lab</td>
+    </tr>
+    <tr class="row-b">
+        <td>Tue</td>
+        <td class="elective">Elective</td>
+        <td class="elective">DataScience</td>
+        <td>Chemistry</td>
+        <td>Break</td>
+        <td class="lab" colspan="2">Data Structure Lab</td>
+    </tr>
+    <tr class="row-a">
+        <td>Wed</td>
+        <td>Workshop</td>
+        <td>Math</td>
+        <td>Physics</td>
+        <td>Break</td>
+        <td class="lab" colspan="2" >Web Technology Lab</td>
+    </tr>
+    <footer>
+        <tr>
+        <td colspan="7">
+            <strong>Legend:</strong>
+            yellow=Math,
+            pink=Break,
+            blue=Lab,
+            red=elective
+</tr>
+        </td>
+    </footer>
+        </table>
+</body>     
+</html>
